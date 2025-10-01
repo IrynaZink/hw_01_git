@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+#root {
+  background-image: url(./assets/221A1393.jpeg);
+  background-size: 180%;
+  background-repeat: no-repeat;
+  display: flex;
+  min-height: 100%;
+  background-color: rgb(248, 248, 240);
+  padding: 100px;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+li {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  z-index: 1;
+  position: fixed;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(122, 129, 137);
+  color: white;
+  font-weight: bold;
+  font-size: 26px;
+  border-bottom: 2px solid black;
+}
+.sticky_try {
+  width: 40px;
+  height: 60px;
+  background-color: rgb(142, 158, 247);
+  top: 100px;
+  color: blue;
+  font-size: 20px;
+  position: sticky;
+}
+
+.main {
+  /* background-image: url(./assets/221A1393.jpeg);
+  background-size: 180%;
+  background-repeat: no-repeat; */
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.box-container {
+  /* background-image: url(./assets/221A1393.jpeg);
+  background-size: 180%;
+  background-repeat: no-repeat; */
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.auto {
+  /* background-image: url(./assets/221A1393.jpeg); */
+  position: relative;
+  width: 200px;
+  padding: 20px;
+  border: 1px solid rgb(27, 3, 3);
+  margin: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  background-color: rgb(208, 208, 211);
+}
+.image {
+  width: 150px;
+  height: auto;
+  margin-bottom: 50px;
+}
+.order {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 20px;
+  color: rgb(239, 12, 12);
+}
+
+.available {
+  position: absolute;
+  top: 0;
+  right: 0;
+  font-size: 20px;
+  color: rgb(62, 155, 62);
+}
+.info {
+  width: 200px;
+  height: 100px;
+  padding: 20px;
+  border: 2px solid rgb(20, 19, 19);
+  margin: 20px;
+}
+
+footer {
+  display: flex;
+  height: 100px;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(215, 210, 219);
+}
